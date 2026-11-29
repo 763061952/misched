@@ -1,7 +1,7 @@
 {
- "version": "3.3.74",
- "versionCode": 1142,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.74/AutoPower_v3.3.74.apk",
+ "version": "3.3.76",
+ "versionCode": 1144,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.76/AutoPower_v3.3.76.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.23/misched_core_v3.3.23.zip",
- "notes": "3.3.74 · 自动省电\n· 修复更新卡里「模块 最新」被错误显示成 App 版本号（现按模块包地址解析：3.3.23）\n· 其余同 3.3.73：档位中文名、官方档交还系统、亮屏立即写频、按钮对齐\n· 下载失败请加 QQ 群 1084149959"
+ "notes": "3.3.76 · 自动省电\n· 引擎卡并入「功耗检测」：AETHER 引擎（原 AEQUITAS 引擎），显示当前档位与前后台限流\n· 写频只跟随五档：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%（自动省电不再另设一套上限，避免冲突）\n· 官方档完全交还系统调度；亮屏瞬间按当前档位重新写频\n· 无 UsageStats 授权时，应用耗电改用 root 读 batterystats（不需要授权）\n· 下载失败请加 QQ 群 1084149959"
 }
