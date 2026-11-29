@@ -1,6 +1,1 @@
-{
- "version": "3.3.21",
- "versionCode": 351,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.21/misched_core_v3.3.21.zip",
- "notes": "模块 v3.3.21：写频上限跟随档位。"
-}
+{"version": "3.3.23", "versionCode": 353, "module": "https://github.com/763061952/misched/releases/download/module-v3.3.23/misched_core_v3.3.23.zip", "notes": "模块 v3.3.23：官方档完全交还系统调度；亮屏瞬间立即重新施加写频；上限跟随档位(40/55/75/92/100%)"}
