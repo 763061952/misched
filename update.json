@@ -1,7 +1,7 @@
 {
- "version": "3.3.68",
- "versionCode": 1136,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.68/AutoPower_v3.3.68.apk",
+ "version": "3.3.69",
+ "versionCode": 1137,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.69/AutoPower_v3.3.69.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.21/misched_core_v3.3.21.zip",
- "notes": "3.3.68 · 自动省电\n· 游戏/相机前台时：功耗记录自动暂停、不做异常判定（只记录日常使用）\n· 卡片与上方/下方区块之间加大间距，不再挤在一起\n· 「全部解除」改成同款质感按钮\n· 「最近处置」色点 + 中文名 + 动作徽标 + 时间\n· 写频上限跟随档位：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%\n· 下载失败请加 QQ 群 1084149959"
+ "notes": "3.3.69 · 自动省电\n· 右侧四枚按钮（三处展开/收起 + 全部解除）统一 78×26、右边缘对齐\n· 游戏/相机前台时功耗记录自动暂停，只记录日常使用\n· 卡片与上下区块间距加大\n· 写频上限跟随档位：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%\n· 下载失败请加 QQ 群 1084149959"
 }
