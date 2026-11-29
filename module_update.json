@@ -2,5 +2,5 @@
  "version": "3.3.25",
  "versionCode": 355,
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.25/misched_core_v3.3.25.zip",
- "notes": "模块 v3.3.25：自动省电不再硬编码 uclamp，改由档位引擎按档位写入（消除与五档冲突）；自动省电=跟随当前档位；含 v3.3.24 的 service.sh 崩溃修复。"
+ "notes": "模块 v3.3.25：自动省电不再硬编码 uclamp，改由档位引擎按档位写入；含 service.sh 崩溃修复；进程快照发布；亮屏立即重写。\n· 作者暂时不更新了。"
 }
