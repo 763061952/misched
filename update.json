@@ -1,7 +1,7 @@
 {
- "version": "3.3.84",
- "versionCode": 1149,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.84/AutoPower_v3.3.84.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.23/misched_core_v3.3.23.zip",
- "notes": "3.3.84 · 自动省电\n· 标题「功耗检测」下新增「引擎」小节：当前档位 + 五档写频目标（极致省电40%/省电55%/均衡75%/性能92%/官方100%）\n· 写频状态改为「目标X%（实际Y%）」，不再和档位对不上\n· 进程列表改由模块发布快照读取（不再逐进程 fork su，修复被 KernelSU 收回超级用户的问题）；刷新 3s→10s\n· 下载失败请加 QQ 群 1084149959"
+ "version": "3.3.85",
+ "versionCode": 1150,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.85/AutoPower_v3.3.85.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.24/misched_core_v3.3.24.zip",
+ "notes": "3.3.85 · 自动省电\n· 【重要】修复模块 service.sh 崩溃：之前每次启动都会因加载错误脚本而立即退出，导致档位/写频/冻结全部不生效\n· 卡面恢复原版：AEQUITAS 引擎卡独立置顶；功耗检测卡去掉「模块限流 / 写频状态」区块，只保留实时瓦数\n· 最近处置：圆点 + 中文名 + 动作徽标 + 时间；QQ/微信/钉钉/Telegram/支付宝 加入永不处置白名单\n· 进程列表改由模块发布快照读取，不再逐进程 fork su（修 KernelSU 收回授权的问题）\n· 模块 v3.3.24 配套更新\n· 下载失败请加 QQ 群 1084149959"
 }
