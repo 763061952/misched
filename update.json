@@ -1,7 +1,7 @@
 {
- "version": "3.3.73",
- "versionCode": 1141,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.73/AutoPower_v3.3.73.apk",
+ "version": "3.3.74",
+ "versionCode": 1142,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.74/AutoPower_v3.3.74.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.23/misched_core_v3.3.23.zip",
- "notes": "3.3.73 · 自动省电\n· 恢复原签名密钥（3.3.72 是误用新密钥的错误版本，请勿安装；已安装 3.3.72 的需卸载一次）\n· 档位名称中文：极致省电 / 省电 / 均衡 / 性能 / 官方 / 游戏\n· 官方档完全交还系统调度；亮屏瞬间按当前档位重新写频\n· 已永久冻结与上方按钮拉开间距；右侧四枚按钮统一尺寸右对齐\n· 模块 v3.3.23 配套\n· 下载失败请加 QQ 群 1084149959"
+ "notes": "3.3.74 · 自动省电\n· 修复更新卡里「模块 最新」被错误显示成 App 版本号（现按模块包地址解析：3.3.23）\n· 其余同 3.3.73：档位中文名、官方档交还系统、亮屏立即写频、按钮对齐\n· 下载失败请加 QQ 群 1084149959"
 }
