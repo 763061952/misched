@@ -1,1 +1,6 @@
-{"version": "3.3.23", "versionCode": 353, "module": "https://github.com/763061952/misched/releases/download/module-v3.3.23/misched_core_v3.3.23.zip", "notes": "模块 v3.3.23：官方档完全交还系统调度；亮屏瞬间立即重新施加写频；上限跟随档位(40/55/75/92/100%)"}
+{
+ "version": "3.3.24",
+ "versionCode": 354,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.24/misched_core_v3.3.24.zip",
+ "notes": "模块 v3.3.24：修复 service.sh 启动即崩溃（档位/写频/冻结全失效）；新增进程快照发布；官方档交还系统；亮屏立即重写。"
+}
