@@ -1,6 +1,6 @@
 {
- "version": "3.3.25",
- "versionCode": 355,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.25/misched_core_v3.3.25.zip",
- "notes": "模块 v3.3.25：自动省电不再硬编码 uclamp，改由档位引擎按档位写入；含 service.sh 崩溃修复；进程快照发布；亮屏立即重写。\n· 作者暂时不更新了。"
+ "version": "3.3.26",
+ "versionCode": 356,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.26/misched_core_v3.3.26.zip",
+ "notes": "模块 v3.3.26：开机自动拉起 cmdloop（命令消费）与 hold_caps（写频守护），修复守护死掉后写频不生效；处置改冻结策略配套。\n· 作者暂时不更新了。"
 }
