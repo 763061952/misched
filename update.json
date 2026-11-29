@@ -1,7 +1,7 @@
 {
- "version": "3.3.69",
- "versionCode": 1137,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.69/AutoPower_v3.3.69.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.21/misched_core_v3.3.21.zip",
- "notes": "3.3.69 · 自动省电\n· 右侧四枚按钮（三处展开/收起 + 全部解除）统一 78×26、右边缘对齐\n· 游戏/相机前台时功耗记录自动暂停，只记录日常使用\n· 卡片与上下区块间距加大\n· 写频上限跟随档位：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%\n· 下载失败请加 QQ 群 1084149959"
+ "version": "3.3.72",
+ "versionCode": 1140,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.72/AutoPower_v3.3.72.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.23/misched_core_v3.3.23.zip",
+ "notes": "3.3.72 · 自动省电\n⚠️ 本版更换了签名密钥（原密钥丢失），旧版用户必须先卸载再安装，App 内设置会清空，模块与冻结名单不受影响。\n· 档位名称改中文：极致省电 / 省电 / 均衡 / 性能 / 官方 / 游戏\n· 官方档完全交还系统调度（守护不再覆盖写频）\n· 亮屏瞬间立即按当前档位重新写频\n· 「已永久冻结」与上方按钮拉开间距；右侧四枚按钮统一 78×26 右对齐\n· 模块 v3.3.23 配套更新\n· 下载失败请加 QQ 群 1084149959"
 }
