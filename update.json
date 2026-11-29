@@ -1,1 +1,7 @@
-{"version": "3.3.57", "versionCode": 1114, "apk": "https://github.com/763061952/misched/releases/download/v3.3.57/AutoPower_v3.3.57.apk", "module": "https://github.com/763061952/misched/releases/download/module-v3.3.18/misched_core_3.3.18.zip", "notes": "修复已知内容。\n\n· 修复亮屏 / 息屏时长在切换界面时短暂跳变（先息屏 7 小时、再跳回亮屏）的问题\n· 时长数据改为跨页面保留，并提高到 15 秒刷新，和系统数据保持一致\n\n装了其他模块可能会有冲突，请自行测试。\nApp 不用锁后台，可以关闭。\n\n下载失败请加 QQ 群 1084149959\n"}
+{
+ "version": "3.3.58",
+ "versionCode": 1125,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.58/AutoPower_v3.3.58.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.20/misched_core_v3.3.20.zip",
+ "notes": "3.3.58 · 自动省电（阶段性收尾版）\n· 新增「功耗检测」单卡：实时整机瓦数(1s，充电中不采样)、写频状态、自动省电 / 后台记录功耗 / 后台检测异常\n· 高占用进程改为每 3 秒实时刷新，可收起；点行就地处置（杀 / 永久冻结 / 解除）\n· 耗电归因重构：六项图标格子 + 应用真图标排行，默认收起、展开才读\n· 新增功耗记录：24 小时窗口，满即整份删除，仅亮屏未充电时记录\n· 处置安全闸：仅后台(adj≥700)、非系统/桌面/输入法、不杀自身，修复闪退\n· 息屏全静默：不检测、不记录、不写任何节点\n· 模块 v3.3.20：持续写频守护(3s重写)、电量分档 45/55/60%、游戏相机自动解除、充电放开、42℃退让\n· 本版为阶段性完善版；作者要离开一段时间，回来再继续。\n· 下载失败请加 QQ 群 1084149959"
+}
