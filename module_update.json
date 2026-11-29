@@ -1,6 +1,6 @@
 {
- "version": "3.3.20",
- "versionCode": 350,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.20/misched_core_v3.3.20.zip",
- "notes": "模块 v3.3.20：\n· 持续写频守护（3 秒重写，对抗 MIUI 覆盖）\n· 按电量分档 45% / 55% / 60%\n· 游戏、相机前台自动解除写频；充电中放开上限\n· 电池 >42℃ 自动退让给系统热控\n· 永久冻结：cgroup 按 uid 记账、SIGSTOP 按 pid 记账，解除双保险 SIGCONT\n· 下载失败请加 QQ 群 1084149959"
+ "version": "3.3.21",
+ "versionCode": 351,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.21/misched_core_v3.3.21.zip",
+ "notes": "模块 v3.3.21：写频上限跟随档位（极致省电40%/省电55%/均衡75%/性能92%/官方100%），持续写频守护按档位重写；游戏/相机/充电/高温/息屏行为不变。"
 }
