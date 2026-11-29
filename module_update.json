@@ -2,5 +2,5 @@
  "version": "3.3.24",
  "versionCode": 354,
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.24/misched_core_v3.3.24.zip",
- "notes": "模块 v3.3.24：修复 service.sh 启动即崩溃（档位/写频/冻结全失效）；新增进程快照发布；官方档交还系统；亮屏立即重写。"
+ "notes": "模块 v3.3.24：修复 service.sh 启动即崩溃（档位/写频/冻结全失效）；新增进程快照发布；官方档交还系统；亮屏立即重写。\n· 作者暂时不更新了：这版是阶段性收尾，功能已可用；有问题请加 QQ 群 1084149959 反馈。"
 }
