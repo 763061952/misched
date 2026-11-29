@@ -1,7 +1,7 @@
 {
- "version": "3.3.76",
- "versionCode": 1144,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.76/AutoPower_v3.3.76.apk",
+ "version": "3.3.84",
+ "versionCode": 1149,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.84/AutoPower_v3.3.84.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.23/misched_core_v3.3.23.zip",
- "notes": "3.3.76 · 自动省电\n· 引擎卡并入「功耗检测」：AETHER 引擎（原 AEQUITAS 引擎），显示当前档位与前后台限流\n· 写频只跟随五档：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%（自动省电不再另设一套上限，避免冲突）\n· 官方档完全交还系统调度；亮屏瞬间按当前档位重新写频\n· 无 UsageStats 授权时，应用耗电改用 root 读 batterystats（不需要授权）\n· 下载失败请加 QQ 群 1084149959"
+ "notes": "3.3.84 · 自动省电\n· 标题「功耗检测」下新增「引擎」小节：当前档位 + 五档写频目标（极致省电40%/省电55%/均衡75%/性能92%/官方100%）\n· 写频状态改为「目标X%（实际Y%）」，不再和档位对不上\n· 进程列表改由模块发布快照读取（不再逐进程 fork su，修复被 KernelSU 收回超级用户的问题）；刷新 3s→10s\n· 下载失败请加 QQ 群 1084149959"
 }
