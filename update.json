@@ -1,7 +1,7 @@
 {
- "version": "3.3.85",
- "versionCode": 1150,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.85/AutoPower_v3.3.85.apk",
+ "version": "3.3.86",
+ "versionCode": 1151,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.86/AutoPower_v3.3.86.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.25/misched_core_v3.3.25.zip",
- "notes": "3.3.85 · 自动省电\n· 【重要】修复模块 service.sh 崩溃：之前每次启动都会因加载错误脚本而立即退出，导致档位/写频/冻结全部不生效\n· 卡面恢复原版：AEQUITAS 引擎卡独立置顶；功耗检测卡去掉「模块限流 / 写频状态」区块，只保留实时瓦数\n· 最近处置：圆点 + 中文名 + 动作徽标 + 时间；QQ/微信/钉钉/Telegram/支付宝 加入永不处置白名单\n· 进程列表改由模块发布快照读取，不再逐进程 fork su（修 KernelSU 收回授权的问题）\n· 模块 v3.3.25 配套更新：自动省电改为跟随档位，不再与五档抢 uclamp\n· 下载失败请加 QQ 群 1084149959\n· 作者暂时不更新了：这版是阶段性收尾，功能已可用；有问题请加 QQ 群 1084149959 反馈。"
+ "notes": "3.3.86 · 自动省电（修复版）\n· 回退 3.3.85 中导致卡死/异常的两处改动：撤销「应用耗电」用 root 读 batterystats 的兜底、撤销进页面时自动申请 su 的 Root 探测、自更新恢复 pm install -r\n· 卡面维持原版：AEQUITAS 引擎卡独立置顶，功耗检测卡只保留实时瓦数与三枚开关\n· 最近处置：圆点 + 中文名 + 动作徽标 + 时间；QQ/微信/钉钉/Telegram/支付宝 永不自动处置\n· 配套模块 v3.3.25：修复 service.sh 启动即崩溃、自动省电改为跟随档位（不再与五档抢 uclamp）\n· 下载失败请加 QQ 群 1084149959\n· 作者暂时不更新了：这版是阶段性收尾，有问题请加 QQ 群反馈。"
 }
