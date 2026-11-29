@@ -1,7 +1,7 @@
 {
- "version": "3.3.60",
- "versionCode": 1128,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.60/AutoPower_v3.3.60.apk",
+ "version": "3.3.62",
+ "versionCode": 1130,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.62/AutoPower_v3.3.62.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.20/misched_core_v3.3.20.zip",
- "notes": "3.3.60 · 自动省电\n· 修复「后台检测异常」按钮点不动（状态改了界面不刷新）\n· 三处展开/收起按钮统一为 64×26 同尺寸，不再被裁切/错位\n· 耗电归因行去掉冗长说明，避免与展开按钮挤压\n· 自动换行文案清理；其余功能同 3.3.58\n· 下载失败请加 QQ 群 1084149959"
+ "notes": "3.3.62 · 自动省电\n· 高占用进程展开状态会记住：切换页面回来不再自动展开\n· 进程列表标注「系统服务」（uid<10000 或保护名单内），一眼区分系统进程\n· 「后台检测异常」状态持久化，切页面/重进仍然开启\n· 三处展开/收起按钮统一 64×26 尺寸\n· 下载失败请加 QQ 群 1084149959"
 }
