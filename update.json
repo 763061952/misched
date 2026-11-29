@@ -1,7 +1,7 @@
 {
- "version": "3.3.67",
- "versionCode": 1135,
- "apk": "https://github.com/763061952/misched/releases/download/v3.3.67/AutoPower_v3.3.67.apk",
+ "version": "3.3.68",
+ "versionCode": 1136,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.3.68/AutoPower_v3.3.68.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.21/misched_core_v3.3.21.zip",
- "notes": "3.3.67 · 自动省电\n· 「全部解除」改成和展开/收起同款质感的按钮（不再是一行小字）\n· 「最近处置」色点 + 中文应用名 + 动作徽标 + 时间\n· 已永久冻结去掉 pid，显示中文名；进程已退出显示“已退出的进程”\n· 写频上限跟随档位：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%\n· 不再弹高功耗 Toast，信息写在卡片内\n· 下载失败请加 QQ 群 1084149959"
+ "notes": "3.3.68 · 自动省电\n· 游戏/相机前台时：功耗记录自动暂停、不做异常判定（只记录日常使用）\n· 卡片与上方/下方区块之间加大间距，不再挤在一起\n· 「全部解除」改成同款质感按钮\n· 「最近处置」色点 + 中文名 + 动作徽标 + 时间\n· 写频上限跟随档位：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%\n· 下载失败请加 QQ 群 1084149959"
 }
