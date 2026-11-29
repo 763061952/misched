@@ -2,5 +2,5 @@
  "version": "3.3.21",
  "versionCode": 351,
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.21/misched_core_v3.3.21.zip",
- "notes": "模块 v3.3.21：写频上限跟随档位（极致省电40%/省电55%/均衡75%/性能92%/官方100%）。"
+ "notes": "模块 v3.3.21：写频上限跟随档位。"
 }
