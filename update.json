@@ -1,7 +1,7 @@
 {
- "version": "3.4.1",
- "versionCode": 1166,
- "apk": "https://github.com/763061952/misched/releases/download/v3.4.1/AutoPower_v3.4.1.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.29/misched_core_v3.3.29.zip",
- "notes": "3.4.1 · 自动省电\n· 修复「更新模块」点了没反应：模块版本与下载地址改用 module_update.json（带 gh-proxy / jsDelivr 兜底），不再依赖 GitHub API\n· 修复「模块 最新」错误显示成 App 版本号\n· 白名单：微信、QQ、小米运动健康、网易云音乐、QQ音乐、QQ音乐简洁版、酷狗、酷我、Spotify、桌面启动器\n· 修复更新说明显示：不再因为说明缺少关键词而回退旧文案\n· 息屏策略统一为「全部关闭」：不检测、不采样、不写频、不记录\n· 处置为系统级后台限制：后台不耗电，点开应用立刻正常（不卡启动页）\n· 配套模块 v3.3.29\n· 下载失败请加 QQ 群 1084149959\n· 作者暂时离开一段时间，这版为阶段性收尾。"
+ "version": "3.4.2",
+ "versionCode": 1167,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.4.2/AutoPower_v3.4.2.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.30/misched_core_v3.3.30.zip",
+ "notes": "3.4.2 · 自动省电\n· 修复三个快充开关「开了又自己关」：开关保护期 9 秒 → 20 秒，避免模块状态还没来得及刷新就被回弹\n· 暴力快充也纳入保护期（之前每次刷新都可能被旧标记覆盖）\n· 修复快充偶尔弹「检测到异物或者液体」：插电后 30 秒内不再写充电限位节点，等 Type-C 检测完成再下发\n· 白名单：微信、QQ、小米运动健康、网易云音乐、QQ音乐、酷狗、酷我、Spotify、桌面启动器\n· 息屏策略统一为「全部关闭」：不检测、不采样、不写频、不记录\n· 配套模块 v3.3.30\n· 下载失败请加 QQ 群 1084149959\n· 作者暂时离开一段时间，这版为阶段性收尾。"
 }
