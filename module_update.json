@@ -1,6 +1,6 @@
 {
- "version": "3.3.26",
- "versionCode": 356,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.26/misched_core_v3.3.26.zip",
- "notes": "模块 v3.3.26：开机自动拉起 cmdloop（命令消费）与 hold_caps（写频守护），修复守护死掉后写频不生效；处置改冻结策略配套。\n· 作者暂时不更新了。"
+ "version": "3.3.27",
+ "versionCode": 357,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.27/misched_core_v3.3.27.zip",
+ "notes": "模块 v3.3.27\n· 新增自动伪装：进游戏开伪装+暂停写频，退出恢复档位\n· 游戏识别连续 2 次确认防抖\n· 开机自动拉起命令消费者与写频守护\n· 自动清理已退出进程的冻结条目\n· 作者暂时离开一段时间。"
 }
