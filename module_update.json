@@ -1,6 +1,6 @@
 {
- "version": "3.3.29",
- "versionCode": 359,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.29/misched_core_v3.3.29.zip",
- "notes": "模块 v3.3.29\n· 修复息屏判断（折叠屏 backlight 不可靠）：改用系统唤醒状态，息屏静默真正生效\n· 息屏策略：不检测、不采样、不写频、不记录\n· 移除息屏采样守护与息屏检测守护\n· 含 v3.3.28：处置改为系统级后台限制，应用可正常打开\n· 作者暂时离开一段时间。"
+ "version": "3.3.30",
+ "versionCode": 360,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.30/misched_core_v3.3.30.zip",
+ "notes": "模块 v3.3.30\n· 修复快充偶尔弹「检测到异物或者液体」：插电后 30 秒内不写充电限位节点（含暴力快充）\n· 其余同 v3.3.29\n· 作者暂时离开一段时间。"
 }
