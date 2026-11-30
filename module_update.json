@@ -1,6 +1,6 @@
 {
- "version": "3.3.28",
- "versionCode": 358,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.28/misched_core_v3.3.28.zip",
- "notes": "模块 v3.3.28\n· 处置改为系统级后台限制（App Standby + AppOps + 待机桶）：后台不再耗电，但应用可以正常打开，不会卡启动页\n· 解除处置时恢复全部限制\n· 含 v3.3.27：进游戏自动开伪装/退出恢复档位、游戏识别连续 2 次防抖、开机自动拉起守护、清理已退出的冻结条目\n· 作者暂时离开一段时间。"
+ "version": "3.3.29",
+ "versionCode": 359,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.29/misched_core_v3.3.29.zip",
+ "notes": "模块 v3.3.29\n· 修复息屏判断（折叠屏 backlight 不可靠）：改用系统唤醒状态，息屏静默真正生效\n· 息屏策略：不检测、不采样、不写频、不记录\n· 移除息屏采样守护与息屏检测守护\n· 含 v3.3.28：处置改为系统级后台限制，应用可正常打开\n· 作者暂时离开一段时间。"
 }
