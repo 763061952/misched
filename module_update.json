@@ -1,6 +1,6 @@
 {
- "version": "3.3.30",
- "versionCode": 360,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.30/misched_core_v3.3.30.zip",
- "notes": "模块 v3.3.30\n· 修复快充偶尔弹「检测到异物或者液体」：插电后 30 秒内不写充电限位节点（含暴力快充）\n· 其余同 v3.3.29\n· 作者暂时离开一段时间。"
+ "version": "3.3.31",
+ "versionCode": 361,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.31/misched_core_v3.3.31.zip",
+ "notes": "模块 v3.3.31\n· 重写命令消费（cmdloop）：按内容触发，0.3 秒轮询，命令作为参数传给 service.sh，抢锁失败自动写回重试，不再丢命令\n· 修复抢锁逻辑误判（等待重试时被当成已拿锁）\n· 快充插电 30 秒冷却，修「检测到异物或者液体」\n· 作者暂时离开一段时间。"
 }
