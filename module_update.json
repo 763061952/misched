@@ -1,6 +1,6 @@
 {
- "version": "3.3.31",
- "versionCode": 361,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.31/misched_core_v3.3.31.zip",
- "notes": "模块 v3.3.31\n· 重写命令消费（cmdloop）：按内容触发，0.3 秒轮询，命令作为参数传给 service.sh，抢锁失败自动写回重试，不再丢命令\n· 修复抢锁逻辑误判（等待重试时被当成已拿锁）\n· 快充插电 30 秒冷却，修「检测到异物或者液体」\n· 作者暂时离开一段时间。"
+ "version": "3.3.32",
+ "versionCode": 362,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.32/misched_core_v3.3.32.zip",
+ "notes": "模块 v3.3.32\n· 修复「进游戏不会自动开伪装」：原设计靠 inotifyd 触发，但没有任何地方启动 inotifyd，脚本从未运行过；改为常驻守护，每 5 秒判定前台应用\n· 连续 2 次判定一致才切换（等效 10 秒确认），切小窗/拉通知栏不误判\n· 开机由 service.sh 自动拉起 game_watch\n· 自身应用从 games.list 移除，避免误判\n· 作者暂时离开一段时间。"
 }
