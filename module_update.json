@@ -1,6 +1,6 @@
 {
- "version": "3.3.33",
- "versionCode": 363,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.33/misched_core_v3.3.33.zip",
- "notes": "模块 v3.3.33\n· 恢复「按 CPU 负载自适应降压」引擎（PERFPRESS）：上限=实时需求(负载/核数 与 CPU 使用率取大)+20% 余量，夹 15~100%，且不超过当前档位上限，低负载自动降压不掉帧\n· 修复退出游戏伪装不关闭：自动开的伪装会同步 mask_user.conf，退出时正确还原（用户手动开的不会被误关）\n· 引擎档位百分比与自动省电对齐（40/55/75/92/100），不再两套表互相覆盖\n· 含 v3.3.32：游戏守护常驻化（原来依赖 inotifyd 从未运行）\n· 作者暂时离开一段时间。"
+ "version": "3.3.34",
+ "versionCode": 364,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.34/misched_core_v3.3.34.zip",
+ "notes": "模块 v3.3.34\n· 修复退出游戏后伪装不关闭：自动开的伪装现在会同步 mask_user.conf，退出游戏正确还原（用户手动开的伪装不受影响）\n· 恢复「按 CPU 负载自适应降压」引擎：上限=实时需求+20% 余量，夹 15~100%，且不超过档位上限，低负载降压不掉帧\n· 引擎档位百分比与自动省电对齐（40/55/75/92/100）\n· 含 v3.3.32/33：游戏守护常驻化、自身从游戏白名单移除\n· 作者暂时离开一段时间。"
 }
