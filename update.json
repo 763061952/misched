@@ -2,6 +2,6 @@
  "version": "3.8.1036",
  "versionCode": 1247,
  "apk": "https://github.com/763061952/misched/releases/download/v3.8.1036/AutoPower_v3.8.1036.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.42/misched_core_v3.3.42.zip",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.43/misched_core_v3.3.43.zip",
  "notes": "自动省电 · 功能一览\n· 五档写频：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%\n· 智能档：固定 50% 写频，充电中自动放开\n· 自动省电 / 记录功耗 / 检测异常 / 后台全冻（微信、QQ、音乐视频类除外）\n· 功耗拆分：屏幕 / 其余 / 进程合计，紧贴实时瓦数下方\n· 天空：24 小时流转；云量「无云 / 默认」\n· 游戏自动模式新增「进游戏不伪装」开关\n· **本版降低功耗检测采样率**：进程列表收起时完全不采样（默认收起），\n  展开才采；采样间隔 3s → 15s；实时瓦数 1s → 收起时 2s\n· 功耗检测卡的进程/频率结果跨页面缓存 60 秒\n· 定位与逐小时都有记忆，打开立刻显示\n· 液态玻璃绘制逻辑与原版完全一致（零改动）\n· 兼容 KernelSU / YukiSU / SuKiSU / APatch / Magisk\n· 息屏彻底静默 · 温度伪装/亮屏快充/暴力快充 · 内置更新 · QQ 群 1084149959"
 }
