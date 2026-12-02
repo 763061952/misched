@@ -1,7 +1,7 @@
 {
- "version": "3.8.1034",
- "versionCode": 1245,
- "apk": "https://github.com/763061952/misched/releases/download/v3.8.1034/AutoPower_v3.8.1034.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.41/misched_core_v3.3.41.zip",
- "notes": "自动省电 · 功能一览\n· 五档写频：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%\n· 智能档：固定 50% 写频，充电中自动放开\n· 写频只按当前档位执行，没有「滑动提频」逻辑\n· 自动省电 / 记录功耗 / 检测异常 / 后台全冻（微信、QQ、音乐视频类除外）\n· 功耗拆分：屏幕 / 其余 / 进程合计，紧贴实时瓦数下方\n· 天空：24 小时流转；云量设置「无云 / 默认」\n· 功耗检测卡的进程列表/频率结果跨页面缓存 60 秒，切回先用缓存渲染\n· 定位与逐小时都有记忆，打开立刻显示\n· 横屏按钮单行显示\n· 液态玻璃绘制逻辑与原版完全一致（零改动）\n· 兼容 KernelSU / YukiSU / SuKiSU / APatch / Magisk\n· 息屏彻底静默 · 温度伪装/亮屏快充/暴力快充 · 内置更新 · QQ 群 1084149959"
+ "version": "3.8.1035",
+ "versionCode": 1246,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.8.1035/AutoPower_v3.8.1035.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.42/misched_core_v3.3.42.zip",
+ "notes": "自动省电 · 功能一览\n· 五档写频：极致省电40% / 省电55% / 均衡75% / 性能92% / 官方100%\n· 智能档：固定 50% 写频，充电中自动放开\n· 自动省电 / 记录功耗 / 检测异常 / 后台全冻（微信、QQ、音乐视频类除外）\n· 功耗拆分：屏幕 / 其余 / 进程合计，紧贴实时瓦数下方\n· 天空：24 小时流转；云量「无云 / 默认」\n· 游戏自动模式新增「进游戏不伪装」开关：开启后进游戏不开启伪装温度，只跑游戏模式\n· 功耗检测卡的进程/频率结果跨页面缓存 60 秒，切页更快\n· 定位与逐小时都有记忆，打开立刻显示\n· 液态玻璃绘制逻辑与原版完全一致（零改动）\n· 兼容 KernelSU / YukiSU / SuKiSU / APatch / Magisk\n· 息屏彻底静默 · 温度伪装/亮屏快充/暴力快充 · 内置更新 · QQ 群 1084149959"
 }
