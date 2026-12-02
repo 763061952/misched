@@ -1,6 +1,6 @@
 {
- "version": "3.3.41",
- "versionCode": 371,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.41/misched_core_v3.3.41.zip",
- "notes": "模块 · 功能一览\n· 五档写频：极致省电 40% / 省电 55% / 均衡 75% / 性能 92% / 官方 100%；智能档固定 50%\n· 常驻写频守护：每 3 秒维持上限，息屏彻底静默、充电放开、42℃ 退让\n· 游戏自动伪装：进游戏开伪装停写频，退出自动恢复档位\n· 后台全冻：除系统/微信/QQ/音乐视频类/桌面输入法外，后台应用一律系统级限制\n· 后台处置：App Standby + AppOps，不杀进程，点开即用\n· 充电：温度伪装、亮屏快充、暴力快充\n· 兼容 KernelSU / YukiSU / SuKiSU / APatch / Magisk\n· 所有守护互斥锁单实例\n· 作者暂时离开一段时间。"
+ "version": "3.3.42",
+ "versionCode": 372,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.42/misched_core_v3.3.42.zip",
+ "notes": "模块 · 功能一览\n· 五档写频：极致省电 40% / 省电 55% / 均衡 75% / 性能 92% / 官方 100%；智能档固定 50%\n· 常驻写频守护：每 3 秒维持上限，息屏彻底静默、充电放开、42℃ 退让\n· 游戏自动伪装：进游戏开伪装停写频，退出自动恢复档位\n· 新增「进游戏不伪装」：开启后进游戏只跑游戏模式，不开启温度伪装\n· 后台全冻：除系统/微信/QQ/音乐视频类/桌面输入法外，后台应用一律系统级限制\n· 充电：温度伪装、亮屏快充、暴力快充\n· 兼容 KernelSU / YukiSU / SuKiSU / APatch / Magisk\n· 作者暂时离开一段时间。"
 }
