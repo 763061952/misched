@@ -1,6 +1,1 @@
-{
- "version": "3.3.58",
- "versionCode": 388,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.58/misched_core_v3.3.58.zip",
- "notes": "修复已知问题\nQQ 群 1084149959"
-}
+{"version": "3.3.58", "versionCode": 389, "module": "https://github.com/763061952/misched/releases/download/module-v3.3.58/misched_core_v3.3.58.zip", "notes": "修复已知问题\n授权门禁：HMAC 真验签 + 设备绑定\nUAF 守护 v2：按 exe 名识别 + 20 秒轮询\nQQ 群 1084149959"}
