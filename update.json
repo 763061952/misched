@@ -1,1 +1,1 @@
-{"version": "3.8.1157", "versionCode": 1378, "url": "https://github.com/763061952/misched/releases/download/v3.8.1157/AutoPower_v3.8.1157.apk", "notes": "修复已知问题\nQQ 群 1084149959\n"}
+{"version": "3.8.1158", "versionCode": 1379, "url": "https://github.com/763061952/misched/releases/download/v3.8.1158/AutoPower_v3.8.1158.apk", "notes": "修复已知问题\n1) 设备识别码不再随系统更新变化\n2) 授权文件被心跳覆盖导致掉激活\n3) 授权与模块状态同步\nQQ 群 1084149959\n"}
