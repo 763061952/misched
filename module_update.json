@@ -1,6 +1,6 @@
 {
- "version": "3.3.68",
- "versionCode": 400,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.68/misched_core_v3.3.68.zip",
- "notes": "修复已知问题\nQQ 群 1084149959"
+ "version": "3.3.69",
+ "versionCode": 401,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.69/misched_core_v3.3.69.zip",
+ "notes": "模块接管记账簿\nQQ 群 1084149959"
 }
