@@ -1,6 +1,6 @@
 {
- "version": "3.3.71",
- "versionCode": 403,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.71/misched_core_v3.3.71.zip",
- "notes": "账本刷新提速：亮屏时长每秒更新\nQQ 群 1084149959"
+ "version": "3.3.72",
+ "versionCode": 404,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.72/misched_core_v3.3.72.zip",
+ "notes": "写频改为每秒真写 · 账本只在切换时记录\nQQ 群 1084149959"
 }
