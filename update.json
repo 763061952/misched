@@ -1,8 +1,8 @@
 {
-  "version": "3.8.1188",
-  "versionCode": 1409,
-  "apk": "https://github.com/763061952/misched/releases/download/v3.8.1188/AutoPower_v3.8.1188.apk",
-  "url": "https://github.com/763061952/misched/releases/download/v3.8.1188/AutoPower_v3.8.1188.apk",
-  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.69/misched_core_v3.3.69.zip",
-  "notes": "模块接管记账簿\nQQ 群 1084149959"
+ "version": "3.8.1189",
+ "versionCode": 1410,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.8.1189/AutoPower_v3.8.1189.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v3.8.1189/AutoPower_v3.8.1189.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.70/misched_core_v3.3.70.zip",
+ "notes": "记账簿按拔电后统计 · 充电期间清零\nQQ 群 1084149959"
 }
