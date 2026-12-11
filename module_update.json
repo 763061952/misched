@@ -1,6 +1,6 @@
 {
- "version": "3.3.72",
- "versionCode": 404,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.72/misched_core_v3.3.72.zip",
- "notes": "写频改为每秒真写 · 账本只在切换时记录\nQQ 群 1084149959"
+ "version": "3.3.73",
+ "versionCode": 405,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.73/misched_core_v3.3.73.zip",
+ "notes": "写频恢复低频（只在被改掉时写回），降低功耗\nQQ 群 1084149959"
 }
