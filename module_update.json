@@ -1,6 +1,6 @@
 {
- "version": "3.3.70",
- "versionCode": 402,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.70/misched_core_v3.3.70.zip",
- "notes": "记账簿改为按拔电后统计：充电期间清零，拔电重新计时\nQQ 群 1084149959"
+ "version": "3.3.71",
+ "versionCode": 403,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.71/misched_core_v3.3.71.zip",
+ "notes": "账本刷新提速：亮屏时长每秒更新\nQQ 群 1084149959"
 }
