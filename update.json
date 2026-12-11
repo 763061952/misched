@@ -1,8 +1,8 @@
 {
- "version": "3.8.1189",
- "versionCode": 1410,
- "apk": "https://github.com/763061952/misched/releases/download/v3.8.1189/AutoPower_v3.8.1189.apk",
- "url": "https://github.com/763061952/misched/releases/download/v3.8.1189/AutoPower_v3.8.1189.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.70/misched_core_v3.3.70.zip",
- "notes": "记账簿按拔电后统计 · 充电期间清零\nQQ 群 1084149959"
+ "version": "3.8.1190",
+ "versionCode": 1411,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.8.1190/AutoPower_v3.8.1190.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v3.8.1190/AutoPower_v3.8.1190.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.71/misched_core_v3.3.71.zip",
+ "notes": "账本刷新提速：亮屏时长每秒更新\nQQ 群 1084149959"
 }
