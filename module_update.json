@@ -1,6 +1,6 @@
 {
- "version": "3.3.73",
- "versionCode": 405,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.73/misched_core_v3.3.73.zip",
- "notes": "写频恢复低频（只在被改掉时写回），降低功耗\nQQ 群 1084149959"
+ "version": "3.3.74",
+ "versionCode": 406,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.74/misched_core_v3.3.74.zip",
+ "notes": "模块最低功耗化：各项采样周期放宽，CPU 5%→2%\nQQ 群 1084149959"
 }
