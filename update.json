@@ -1,8 +1,8 @@
 {
- "version": "3.8.1190",
- "versionCode": 1411,
- "apk": "https://github.com/763061952/misched/releases/download/v3.8.1190/AutoPower_v3.8.1190.apk",
- "url": "https://github.com/763061952/misched/releases/download/v3.8.1190/AutoPower_v3.8.1190.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.71/misched_core_v3.3.71.zip",
- "notes": "账本刷新提速：亮屏时长每秒更新\nQQ 群 1084149959"
+ "version": "3.8.1193",
+ "versionCode": 1414,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.8.1193/AutoPower_v3.8.1193.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v3.8.1193/AutoPower_v3.8.1193.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.80/misched_core_v3.3.80.zip",
+ "notes": "亮屏/息屏时长回到 App 自己计算（模块不再采样）\nQQ 群 1084149959"
 }
