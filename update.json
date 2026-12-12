@@ -1,8 +1,8 @@
 {
- "version": "3.8.1193",
- "versionCode": 1414,
- "apk": "https://github.com/763061952/misched/releases/download/v3.8.1193/AutoPower_v3.8.1193.apk",
- "url": "https://github.com/763061952/misched/releases/download/v3.8.1193/AutoPower_v3.8.1193.apk",
+ "version": "3.8.1195",
+ "versionCode": 1416,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.8.1195/AutoPower_v3.8.1195.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v3.8.1195/AutoPower_v3.8.1195.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v3.3.80/misched_core_v3.3.80.zip",
- "notes": "亮屏/息屏时长回到 App 自己计算（模块不再采样）\nQQ 群 1084149959"
+ "notes": "删除记录功耗与已永久冻结；耗电归因补齐 12 项分项明细\nQQ 群 1084149959"
 }
