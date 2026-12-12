@@ -1,6 +1,6 @@
 {
- "version": "3.3.78",
- "versionCode": 410,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.78/misched_core_3.3.78.zip",
- "notes": "充电期间不计亮屏时长（拔电后才开始计时）\n关快充不再 30W：电池/充电器热区伪装跟随快充开关，关快充即恢复真实温度 6W\nCPU/GPU 伪装不受影响\nQQ 群 1084149959"
+ "version": "3.3.80",
+ "versionCode": 412,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.80/misched_core_v3.3.80.zip",
+ "notes": "回到 3.3.68 的亮屏/息屏计算方式：模块不再采样记录\nQQ 群 1084149959"
 }
