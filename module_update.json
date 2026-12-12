@@ -1,6 +1,6 @@
 {
- "version": "3.3.77",
- "versionCode": 409,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.77/misched_core_3.3.77.zip",
- "notes": "账本修复：亮屏时长/息屏时长不再恒 0（键名对齐 + state_at 插值 + 镜像守护每 4 秒刷新）\n修复 App 私有目录在 init namespace 下写不到（改走 /proc/1/root）\n沿用：更新模块不改伪装开关、CPU 温度通道保全\nQQ 群 1084149959"
+ "version": "3.3.78",
+ "versionCode": 410,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.78/misched_core_3.3.78.zip",
+ "notes": "充电期间不计亮屏时长（拔电后才开始计时）\n关快充不再 30W：电池/充电器热区伪装跟随快充开关，关快充即恢复真实温度 6W\nCPU/GPU 伪装不受影响\nQQ 群 1084149959"
 }
