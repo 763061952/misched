@@ -1,6 +1,6 @@
 {
- "version": "3.3.75",
- "versionCode": 407,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.75/misched_core_3.3.75.zip",
- "notes": "修复：更新模块后温度伪装自己打开（更新包 mask_user.conf 改为 0 + 外部权威意愿守护）\n修复：CPU 温度没伪装、只有电池伪装（board_sensor_temp 被 mi_thermald 每 2 秒回写，现由守护抢占）\ncmdloop 新增 App 命令审计日志\nQQ 群 1084149959"
+ "version": "3.3.76",
+ "versionCode": 408,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.76/misched_core_3.3.76.zip",
+ "notes": "账本输出修复：App 的「亮屏时长/息屏时间」不再恒为 0（键名对齐 + 当前段插值）\n沿用：更新模块不改伪装开关、CPU 温度通道保全\nQQ 群 1084149959"
 }
