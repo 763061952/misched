@@ -1,6 +1,6 @@
 {
- "version": "3.3.76",
- "versionCode": 408,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.76/misched_core_3.3.76.zip",
- "notes": "账本输出修复：App 的「亮屏时长/息屏时间」不再恒为 0（键名对齐 + 当前段插值）\n沿用：更新模块不改伪装开关、CPU 温度通道保全\nQQ 群 1084149959"
+ "version": "3.3.77",
+ "versionCode": 409,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.77/misched_core_3.3.77.zip",
+ "notes": "账本修复：亮屏时长/息屏时长不再恒 0（键名对齐 + state_at 插值 + 镜像守护每 4 秒刷新）\n修复 App 私有目录在 init namespace 下写不到（改走 /proc/1/root）\n沿用：更新模块不改伪装开关、CPU 温度通道保全\nQQ 群 1084149959"
 }
