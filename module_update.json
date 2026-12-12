@@ -1,6 +1,6 @@
 {
- "version": "3.3.74",
- "versionCode": 406,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.74/misched_core_v3.3.74.zip",
- "notes": "模块最低功耗化：各项采样周期放宽，CPU 5%→2%\nQQ 群 1084149959"
+ "version": "3.3.75",
+ "versionCode": 407,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.75/misched_core_3.3.75.zip",
+ "notes": "修复：更新模块后温度伪装自己打开（更新包 mask_user.conf 改为 0 + 外部权威意愿守护）\n修复：CPU 温度没伪装、只有电池伪装（board_sensor_temp 被 mi_thermald 每 2 秒回写，现由守护抢占）\ncmdloop 新增 App 命令审计日志\nQQ 群 1084149959"
 }
