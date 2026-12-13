@@ -1,6 +1,6 @@
 {
- "version": "3.3.84",
- "versionCode": 416,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.84/misched_core_v3.3.84.zip",
- "notes": "UAF 守护降功耗：空闲开销 14%→0.03% 单核\nQQ 群 1084149959"
+ "version": "3.3.85",
+ "versionCode": 417,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.85/misched_core_v3.3.85.zip",
+ "notes": "模块全面降功耗：各守护 CPU 7.4%→0~2%\nQQ 群 1084149959"
 }
