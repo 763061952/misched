@@ -1,6 +1,6 @@
 {
- "version": "3.3.82",
- "versionCode": 414,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.82/misched_core_v3.3.82.zip",
- "notes": "修复游戏四个开关没有记忆（权威意愿移到模块外）\nQQ 群 1084149959"
+ "version": "3.3.83",
+ "versionCode": 415,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.83/misched_core_v3.3.83.zip",
+ "notes": "移除前台 CFS 配额（会导致系统卡死），保留游戏开关记忆修复\nQQ 群 1084149959"
 }
