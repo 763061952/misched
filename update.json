@@ -1,8 +1,8 @@
 {
- "version": "3.8.1195",
- "versionCode": 1416,
- "apk": "https://github.com/763061952/misched/releases/download/v3.8.1195/AutoPower_v3.8.1195.apk",
- "url": "https://github.com/763061952/misched/releases/download/v3.8.1195/AutoPower_v3.8.1195.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.80/misched_core_v3.3.80.zip",
- "notes": "删除记录功耗与已永久冻结；耗电归因补齐 12 项分项明细\nQQ 群 1084149959"
+ "version": "3.8.1219",
+ "versionCode": 1440,
+ "apk": "https://github.com/763061952/misched/releases/download/v3.8.1219/AutoPower_v3.8.1219.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v3.8.1219/AutoPower_v3.8.1219.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.82/misched_core_v3.3.82.zip",
+ "notes": "游戏四个开关改为读写模块外权威意愿，更新模块不再被重置\nQQ 群 1084149959"
 }
