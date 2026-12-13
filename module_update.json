@@ -1,6 +1,6 @@
 {
- "version": "3.3.81",
- "versionCode": 413,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.81/misched_core_3.3.81.zip",
- "notes": "在 3.3.80 基础上仅修复「更新模块后伪装温度自己开启」\n更新包 conf 改 0 + 目录外权威意愿守护（更新覆盖不到）\n其余功能与 3.3.80 完全一致\nQQ 群 1084149959"
+ "version": "3.3.82",
+ "versionCode": 414,
+ "module": "https://github.com/763061952/misched/releases/download/module-v3.3.82/misched_core_v3.3.82.zip",
+ "notes": "修复游戏四个开关没有记忆（权威意愿移到模块外）\nQQ 群 1084149959"
 }
