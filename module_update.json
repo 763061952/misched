@@ -1,6 +1,6 @@
 {
- "version": "4.0.3",
- "versionCode": 422,
- "module": "https://github.com/763061952/misched/releases/download/module-v4.0.3/misched_core_v4.0.3.zip",
+ "version": "4.0.4",
+ "versionCode": 423,
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.0.4/misched_core_v4.0.4.zip",
  "notes": "修复已知问题\nQQ 群 1084149959"
 }
