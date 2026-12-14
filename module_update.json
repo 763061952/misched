@@ -2,5 +2,5 @@
  "version": "4.0.8",
  "versionCode": 427,
  "module": "https://github.com/763061952/misched/releases/download/module-v4.0.8/misched_core_v4.0.8.zip",
- "notes": "修复 App 自动更新失败（4.0.7 的安装清理脚本误杀安装命令父 shell）；升级后仍自动继承旧设置、清理旧 3.x 守护；其余同 4.0.7\nQQ 群 1084149959"
+ "notes": "修复已知问题\nQQ 群 1084149959"
 }
