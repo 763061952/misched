@@ -1,6 +1,5 @@
 {
- "version": "3.3.86",
- "versionCode": 418,
- "module": "https://github.com/763061952/misched/releases/download/module-v3.3.86/misched_core_v3.3.86.zip",
- "notes": "息屏零活动：screenwatch 事件驱动，息屏不再保留任何轮询\nQQ 群 1084149959"
+ "version": "4.0-ys",
+ "versionCode": 419,
+ "notes": "单二进制事件驱动架构：守护自耗 5.2%→0.1%，唤醒 96/s→3/s\nQQ 群 1084149959"
 }
