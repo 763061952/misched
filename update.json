@@ -1,8 +1,8 @@
 {
- "version": "3.8.1220",
- "versionCode": 1441,
- "apk": "https://github.com/763061952/misched/releases/download/v3.8.1220/AutoPower_v3.8.1220.apk",
- "url": "https://github.com/763061952/misched/releases/download/v3.8.1220/AutoPower_v3.8.1220.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v4.0.4/misched_core_v4.0.4.zip",
- "notes": "修复已知问题\nQQ 群 1084149959"
+ "version": "4.0.0",
+ "versionCode": 1500,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.0.0/AutoPower_v4.0.0.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.0.0/AutoPower_v4.0.0.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.2.5/misched_core_v4.2.5.zip",
+ "notes": "实验性更新，部分功能尚未完全验证\nQQ 群 1084149959"
 }
