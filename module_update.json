@@ -1,6 +1,6 @@
 {
- "version": "4.0.6",
- "versionCode": 425,
- "module": "https://github.com/763061952/misched/releases/download/module-v4.0.6/misched_core_v4.0.6.zip",
- "notes": "更新后无需重启：自动解冻旧版残留冻结；修复相册卡死、图片打不开、程序假死、录屏打不开\nQQ 群 1084149959"
+ "version": "4.0.7",
+ "versionCode": 426,
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.0.7/misched_core_v4.0.7.zip",
+ "notes": "修复：相册卡死/图片打不开/程序假死/录屏打不开（升级免重启）；升级旧版3.x自动继承用户设置并清理旧守护；处置只限制不解杀；LSPosed/LSPatch 豁免；停用重复写频\nQQ 群 1084149959"
 }
