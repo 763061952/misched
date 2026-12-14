@@ -2,5 +2,5 @@
  "version": "4.0.2",
  "versionCode": 421,
  "module": "https://github.com/763061952/misched/releases/download/module-v4.0.2/misched_core_v4.0.2.zip",
- "notes": "修复已知问题\nQQ 群 1084149959"
+ "notes": "v4.0 单二进制事件驱动架构：ms_sentry(28KB)取代旧6进程 shell 守护，CPU 自耗 5.2%→0.1%。省电规则(tier_freq 四档绝对频率表+GPU boost + mode 日用/游戏独立档)，带 SHA256 自校验防篡改、supervisor 被杀自愈+失败归还节点、三重进程身份识别。息屏放手深度冻结，亮屏按档位写频。实测息屏电流与同类方案等效(310~320mA)。配置见 tier_freq.conf/mode.conf/gpu_boost.conf。\nQQ 群 1084149959"
 }
