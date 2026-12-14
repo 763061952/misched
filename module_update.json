@@ -1,5 +1,6 @@
 {
  "version": "4.0.1",
  "versionCode": 420,
- "notes": "修复前台 uclamp 残留导致 QQ/短信打不开；改用纯数字版本号以便 App 更新\nQQ 群 1084149959"
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.0.1/misched_core_v4.0.1.zip",
+ "notes": "修复已知问题\nQQ 群 1084149959"
 }
