@@ -1,6 +1,6 @@
 {
- "version": "4.0.4",
- "versionCode": 423,
- "module": "https://github.com/763061952/misched/releases/download/module-v4.0.4/misched_core_v4.0.4.zip",
- "notes": "正式接入新架构\nQQ 群 1084149959"
+ "version": "4.0.5",
+ "versionCode": 424,
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.0.5/misched_core_v4.0.5.zip",
+ "notes": "修复相册卡死、图片打不开、程序假死、录屏打不开\nQQ 群 1084149959"
 }
