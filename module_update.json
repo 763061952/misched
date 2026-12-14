@@ -1,5 +1,5 @@
 {
- "version": "4.0-ys",
- "versionCode": 419,
- "notes": "单二进制事件驱动架构：守护自耗 5.2%→0.1%，唤醒 96/s→3/s\nQQ 群 1084149959"
+ "version": "4.0.1",
+ "versionCode": 420,
+ "notes": "修复前台 uclamp 残留导致 QQ/短信打不开；改用纯数字版本号以便 App 更新\nQQ 群 1084149959"
 }
