@@ -1,8 +1,8 @@
 {
- "version": "4.0.1",
- "versionCode": 1501,
- "apk": "https://github.com/763061952/misched/releases/download/v4.0.1/AutoPower_v4.0.1.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.0.1/AutoPower_v4.0.1.apk",
+ "version": "4.0.2",
+ "versionCode": 1502,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.0.2/AutoPower_v4.0.2.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.0.2/AutoPower_v4.0.2.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v4.2.5/misched_core_v4.2.5.zip",
- "notes": "自动省电 v4.0.1 实验版\n\n本次为实验性更新，部分功能尚未完全验证。请先刷入配套模块 v4.2.5，再安装 App。\n\n修复与改动：\n- 授权系统 UI 还原为原翻页钟样式，已授权显示“长期授权”，试用显示每秒倒计时与剩余天/时/分\n- 修复设备码显示为 shell 报错的问题（EngineAuth 命令引号错误），并过滤非法输出\n- 模块安装脚本修复：配套控制脚本复制逻辑原先位于 exit 0 后不执行，现已移到 exit 之前\n- 试用与正式授权区分：只有 RQ2 正式授权显示“长期授权”，7 天试用显示“剩余 N 天 X 时”\n- 提供独立授权生成工具“自动省电 · 授权生成”（作者侧离线 RQ2 发码）\n\n已包含 v4.0.0 的全部功能：\n- O3 三集群五档限频、CPU 压制、省电优先、自研自动调度、自动线程\n- 深度睡眠、亮屏快充、温度伪装、暴力快充\n- ≥43°C 只停 CPU 调度、快充/伪装可用；伪装开启不写频\n- 悬浮窗回桌面刷新、字体优化、使用说明沉浸式\n- 耗电页中文时长、mAh、图标显示修复\n- 默认模糊 0.6\n"
+ "notes": "自动省电 v4.0.2 实验版\n\n本次为实验性更新，部分功能尚未完全验证。请先刷入配套模块 v4.2.5，再安装 App。\n\n修复与改动：\n- 翻页时钟无论什么状态都持续翻页：已授权/已到期显示当前本地时间每秒跳秒，试用显示剩余倒计时\n- 试用改由闭源引擎内部校验（引擎自带 7 天模块绑定试用、HMAC 签名、时钟回拨检测）\n- 移除 trial_ctl.sh（不再在脚本里暴露 HMAC 密钥），App 直接读取引擎 --license-status 的 trial 字段\n- 修复设备码显示为 shell 报错的问题（EngineAuth 命令引号错误），并过滤非法输出\n- 授权生成工具密钥改为运行期 XOR 还原，APK dex 内不再含明文密钥\n- 模块安装脚本修复：配套控制脚本复制逻辑原先位于 exit 0 后不执行，现已移到 exit 之前\n- 提供独立授权生成工具“自动省电 · 授权生成”（作者侧离线 RQ2 发码）\n"
 }
