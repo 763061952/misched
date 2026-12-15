@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "versionCode": 2,
-  "apk": "https://github.com/763061952/misched/releases/download/panel-v1.0.1/MischedPanel_v1.0.1.apk",
+  "version": "1.0.2",
+  "versionCode": 3,
+  "apk": "https://github.com/763061952/misched/releases/download/panel-v1.0.2/MischedPanel_v1.0.2.apk",
   "notes": "独立轻量管理器：读取 module_update.json 显示并更新 misched_core 模块，支持 App 自身更新；多线路镜像（api / gh-proxy / ghfast / jsDelivr / raw）；需要 root。"
 }
