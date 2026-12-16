@@ -1,1 +1,1 @@
-{"version": "4.3.3", "versionCode": 40303, "module": "https://github.com/763061952/misched/releases/download/module-v4.3.3/misched_core_v4.3.3.zip", "notes": ""}
+{"version": "4.5.0", "versionCode": 40500, "module": "https://github.com/763061952/misched/releases/download/module-v4.5.0/misched_core_v4.5.0.zip", "notes": "模块 v4.5.0（空壳）\n· 只保留开机属性、游戏白名单、旧版清理、卸载清理；五档/假温/写频/刷新率/冻结/还原全部由 App 一次性直写\n· 刷入自动清理旧守护/旧钩子/旧脚本残留，并把假温/频率/刷新率/手冻记录还原默认\n· 先升级 App 4.3.26+ 再刷本模块；旧版 App 不能配空壳模块\n· 不要同时安装其他省电/调度模块"}
