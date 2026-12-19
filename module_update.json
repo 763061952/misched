@@ -1,6 +1,6 @@
 {
- "version": "4.5.12",
- "versionCode": 40512,
- "module": "https://github.com/763061952/misched/releases/download/module-v4.5.12/misched_core_v4.5.12.zip",
- "notes": "模块 v4.5.12\n· 补全一键还原：热区/假温/刷新率/PowerKeeper 阈值/CloudUpdate 组件全还原\n· 停用温度伪装、亮屏快充、刷新率控制，仅保留写频与官方省电模式"
+ "version": "4.5.13",
+ "versionCode": 40513,
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.5.13/misched_core_v4.5.13.zip",
+ "notes": "更新圣诞主题！🪅\nQQ群1084149959"
 }
