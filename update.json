@@ -1,8 +1,8 @@
 {
- "version": "4.5.39",
- "versionCode": 40539,
- "apk": "https://github.com/763061952/misched/releases/download/v4.5.39/AutoPower_v4.5.39.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.5.39/AutoPower_v4.5.39.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v4.5.16/misched_core_v4.5.16.zip",
+ "version": "4.5.40",
+ "versionCode": 40540,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.5.40/AutoPower_v4.5.40.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.5.40/AutoPower_v4.5.40.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.5.17/misched_core_v4.5.17.zip",
  "notes": "更新圣诞主题！🪅\nQQ群1084149959"
 }
