@@ -1,6 +1,6 @@
 {
- "version": "4.5.10",
- "versionCode": 40510,
- "module": "https://github.com/763061952/misched/releases/download/module-v4.5.10/misched_core_v4.5.10.zip",
- "notes": "模块 v4.5.10 闭源版\n· 停用全部冻结：后台全冻 / 永久冻结 / 手动冻结 / Xposed cgroup.freeze / 死限与自适应锁后台 / 检测异常，全部关闭\n· 刷入本模块即自动一键还原：解冻名单内与 cgroup.freeze=1 的进程、清掉冻结与检测异常标志、还原被 AppOps / Standby 锁住的后台、重置 Doze 白名单\n· 新增 flash_restore.sh，customize.sh 刷入时自动调用\n· 配套 App 4.5.20"
+ "version": "4.5.12",
+ "versionCode": 40512,
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.5.12/misched_core_v4.5.12.zip",
+ "notes": "模块 v4.5.12\n· 补全一键还原：热区/假温/刷新率/PowerKeeper 阈值/CloudUpdate 组件全还原\n· 停用温度伪装、亮屏快充、刷新率控制，仅保留写频与官方省电模式"
 }
