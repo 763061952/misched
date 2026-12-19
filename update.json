@@ -4,5 +4,5 @@
  "apk": "https://github.com/763061952/misched/releases/download/v4.5.20/AutoPower_v4.5.20.apk",
  "url": "https://github.com/763061952/misched/releases/download/v4.5.20/AutoPower_v4.5.20.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v4.5.10/misched_core_v4.5.10.zip",
- "notes": "自动省电 4.5.20（配套模块 v4.5.10）\n· 停用全部冻结：后台全冻 / 永久冻结 / 手动冻结 / Xposed cgroup.freeze / 死限与自适应锁后台 / 检测异常\n· 「后台全冻」「检测异常」开关强制关闭，启动不再恢复与下发命令\n· 启动还原 gms/xmsf/gallery 的 AppOps 与 standby\n· 圣诞主题：全屏圣诞场景背景、底部液态玻璃频率条（CPU 三簇 + GPU top/core）、24 小时梦幻天色渐变\n· 刷入模块 v4.5.10 即自动一键还原"
+ "notes": "自动省电 4.5.20（配套模块 v4.5.10）\n· 停用全部冻结：后台全冻 / 永久冻结 / 手动冻结 / Xposed cgroup.freeze / 死限与自适应锁后台 / 检测异常\n· 「后台全冻」「检测异常」开关强制关闭，启动不再恢复与下发命令\n· 启动还原 gms/xmsf/gallery 的 AppOps 与 standby\n· 本版不带圣诞主题"
 }
