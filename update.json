@@ -4,5 +4,5 @@
  "apk": "https://github.com/763061952/misched/releases/download/v4.5.22/AutoPower_v4.5.22.apk",
  "url": "https://github.com/763061952/misched/releases/download/v4.5.22/AutoPower_v4.5.22.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v4.5.12/misched_core_v4.5.12.zip",
- "notes": "自动省电 4.5.22\n· 默认主题=圣诞\n· 移除全部 Xposed/LSPosed 入口（不再显示 Xposed 未激活）\n· 圣诞场景细节与挂饰优化、背景树修复、液态玻璃 CPU/机型字、放烟花按钮\n· 配套模块 v4.5.12（热区/刷新率还原 + 一键还原补齐）"
+ "notes": "更新圣诞主题！🪅"
 }
