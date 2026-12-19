@@ -1,8 +1,8 @@
 {
- "version": "4.5.20",
- "versionCode": 40520,
- "apk": "https://github.com/763061952/misched/releases/download/v4.5.20/AutoPower_v4.5.20.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.5.20/AutoPower_v4.5.20.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v4.5.10/misched_core_v4.5.10.zip",
- "notes": "自动省电 4.5.20（配套模块 v4.5.10）\n· 停用全部冻结：后台全冻 / 永久冻结 / 手动冻结 / Xposed cgroup.freeze / 死限与自适应锁后台 / 检测异常\n· 「后台全冻」「检测异常」开关强制关闭，启动不再恢复与下发命令\n· 启动还原 gms/xmsf/gallery 的 AppOps 与 standby\n· 本版不带圣诞主题"
+ "version": "4.5.22",
+ "versionCode": 40522,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.5.22/AutoPower_v4.5.22.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.5.22/AutoPower_v4.5.22.apk",
+ "module": "https://github.com/763061952/misched/releases/download/module-v4.5.12/misched_core_v4.5.12.zip",
+ "notes": "自动省电 4.5.22\n· 默认主题=圣诞\n· 移除全部 Xposed/LSPosed 入口（不再显示 Xposed 未激活）\n· 圣诞场景细节与挂饰优化、背景树修复、液态玻璃 CPU/机型字、放烟花按钮\n· 配套模块 v4.5.12（热区/刷新率还原 + 一键还原补齐）"
 }
