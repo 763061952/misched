@@ -1,8 +1,8 @@
 {
- "version": "4.6.209",
- "versionCode": 40709,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.209/AutoPower_v4.6.209.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.209/AutoPower_v4.6.209.apk",
+ "version": "4.6.210",
+ "versionCode": 40710,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.210/AutoPower_v4.6.210.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.210/AutoPower_v4.6.210.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v4.5.17/misched_core_v4.5.17.zip",
  "notes": "新增「壁纸」主题！🖼\n可自定义壁纸：系统相册/文件选择图片、视频、GIF；默认自绘动态壁纸（黄昏湖面、远山鸟居、樱花枝、飘落花瓣、水面波光、萤火）。\n支持连接/读取 Steam 壁纸引擎（Wallpaper Engine）本地壁纸：点击右上角相册玻璃图标选择「壁纸引擎壁纸」，可导入本机壁纸引擎下载的 .mpkg；视频类与视频纹理类壁纸直接提取 4K 原片播放，场景类壁纸回退预览图/GIF。\n壁纸主题功能：液态玻璃时钟日期、景深遮挡、自动适配横竖屏与内外屏布局并分别记住位置、液态玻璃 CPU/GPU/电池/实时功耗/内存/刷新率卡片，可开关、长按 2 秒解锁拖动、双击隐藏，时钟/卡片/相册全部支持拖动与缩放。\n日系主题彻底还原为原版设计；壁纸主题新增独立图标。\n优化后台功耗：停止残留采样脚本与后台帧循环，壁纸主题 30fps。\n修复折叠展开白屏/UI错乱、相册图标错位、GPU频率单位与卡片字体错位。\nQQ群1084149959"
 }
