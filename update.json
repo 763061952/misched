@@ -4,5 +4,5 @@
  "apk": "https://github.com/763061952/misched/releases/download/v4.6.215/AutoPower_v4.6.215.apk",
  "url": "https://github.com/763061952/misched/releases/download/v4.6.215/AutoPower_v4.6.215.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v4.5.17/misched_core_v4.5.17.zip",
- "notes": "优化雪天夜间模式\nQQ群1084149959"
+ "notes": "优化雪天夜间模式\n伪装和温度伪装可以和挡位一起常开了，不耗电，一次性写入\nQQ群1084149959"
 }
