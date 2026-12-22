@@ -1,8 +1,8 @@
 {
- "version": "4.6.247",
- "versionCode": 40747,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.247/AutoPower_v4.6.247.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.247/AutoPower_v4.6.247.apk",
+ "version": "4.6.248",
+ "versionCode": 40748,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.248/AutoPower_v4.6.248.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.248/AutoPower_v4.6.248.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v4.5.17/misched_core_v4.5.17.zip",
- "notes": "- 圣诞主题夜间玻璃改为深蓝透明，天气主题夜间保持中性透明。\n- 极致省电写频上限改为 30%。\n- 自动调度新增 CPU 频率可视化：按簇显示当前频率与写频上限，适配所有 CPU 型号，并显示识别到的 CPU 型号（如玄戒 O3）。\n- 移除“后台全冻”“检测异常”两个开关；保留后台 CPU 限制、深度睡眠、手动冻结与只读监控等安全方式。\nQQ群1084149959"
+ "notes": "- 全界面小字号统一调大一档：说明文字、标签、正文、图表小字整体提升约 1sp，最低 9.4sp。\nQQ群1084149959"
 }
