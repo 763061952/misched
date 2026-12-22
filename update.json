@@ -1,8 +1,8 @@
 {
- "version": "4.6.248",
- "versionCode": 40748,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.248/AutoPower_v4.6.248.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.248/AutoPower_v4.6.248.apk",
+ "version": "4.6.249",
+ "versionCode": 40749,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.249/AutoPower_v4.6.249.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.249/AutoPower_v4.6.249.apk",
  "module": "https://github.com/763061952/misched/releases/download/module-v4.5.17/misched_core_v4.5.17.zip",
- "notes": "- 全界面小字号统一调大一档：说明文字、标签、正文、图表小字整体提升约 1sp，最低 9.4sp。\nQQ群1084149959"
+ "notes": "- 耗电页“使用过程”图优化：X 轴按宽度自适应刻度，不再重叠；应用图标最多 3 层并放大、去重，曲线主体更清晰。\nQQ群1084149959"
 }
