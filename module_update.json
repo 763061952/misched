@@ -2,5 +2,5 @@
  "version": "4.5.31",
  "versionCode": 40531,
  "module": "https://github.com/763061952/misched/releases/download/module-v4.5.31/misched_core_v4.5.31.zip",
- "notes": "v4.5.31：五档三簇固定上限、模式热曲线、预检/基线/外部变更、可见性快照；已移除检测异常和自研冻结；纯 App 会禁用本模块；修复 tr 死循环。墓碑由 App 内置 XMillet 提供。"
+ "notes": "v4.5.31：五档三簇固定上限、模式热曲线、预检/基线/外部变更、可见性快照；已移除检测异常和自研冻结；纯 App 会禁用本模块；修复 tr 死循环。墓碑由 App 内置墓碑引擎提供。"
 }
