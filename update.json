@@ -1,7 +1,7 @@
 {
- "version": "4.6.303",
- "versionCode": 40803,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.303/AutoPower_v4.6.303.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.303/AutoPower_v4.6.303.apk",
- "notes": "全新的墓碑冻结。勾选 LSPosed 后软重启生效。完整适配壁纸主题。"
+ "version": "4.6.304",
+ "versionCode": 40804,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.304/AutoPower_v4.6.304.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.304/AutoPower_v4.6.304.apk",
+ "notes": "全新的墓碑冻结。勾选 LSPosed 后软重启生效。完整适配壁纸主题。还原官方热区与调度，修复热区被锁死、官方无法降频和锁刷新率的问题。"
 }
