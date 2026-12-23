@@ -1,7 +1,7 @@
 {
- "version": "4.6.317",
- "versionCode": 40817,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.317/AutoPower_v4.6.317.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.317/AutoPower_v4.6.317.apk",
- "notes": "温度伪装和档位不能一起开：打开伪装时档位交还官方，关闭后恢复档位。全新的墓碑冻结。勾选 LSPosed 后软重启生效。完整适配壁纸主题。还原官方热区与调度。极致省电 42°C 以上也交还官方。一键还原也交还官方。CPU 卡重做：核心、官方热控、GPU 条、负载。修复悬浮监控关闭后 FPS 轮询残留。"
+ "version": "4.6.319",
+ "versionCode": 40819,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.319/AutoPower_v4.6.319.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.319/AutoPower_v4.6.319.apk",
+ "notes": "全新的墓碑冻结。温度伪装和档位不能一起开。勾选 LSPosed 后软重启生效。完整适配壁纸主题。还原官方热区与调度。极致省电 42°C 以上也交还官方。一键还原也交还官方。CPU 卡重做。修复悬浮监控残留功耗。修复壁纸主题卡片数据。时钟长按0.5秒解锁，日期默认隐藏。"
 }
