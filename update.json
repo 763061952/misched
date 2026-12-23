@@ -1,7 +1,7 @@
 {
- "version": "4.6.283",
- "versionCode": 40783,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.283/AutoPower_v4.6.283.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.283/AutoPower_v4.6.283.apk",
+ "version": "4.6.285",
+ "versionCode": 40785,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.285/AutoPower_v4.6.285.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.285/AutoPower_v4.6.285.apk",
  "notes": "全新的墓碑冻结。勾选 LSPosed 后软重启生效。"
 }
