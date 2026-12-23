@@ -3,6 +3,5 @@
  "versionCode": 40782,
  "apk": "https://github.com/763061952/misched/releases/download/v4.6.282/AutoPower_v4.6.282.apk",
  "url": "https://github.com/763061952/misched/releases/download/v4.6.282/AutoPower_v4.6.282.apk",
- "module": "https://github.com/763061952/misched/releases/download/module-v4.5.31/misched_core_v4.5.31.zip",
- "notes": "纯 App：禁用 misched_core，DirectEngine 按三簇固定目标细分写频（智能 1.6416/1.6512/2.0448 GHz 等），一次性写入，且不会重新启用模块；模块版：misched_core 常驻调度。墓碑冻结内置在 App 中，需 LSPosed 启用本 App（system + com.miui.powerkeeper），仅支持小米 HyperOS 1.0~4.0。"
+ "notes": "纯 App 单版本：禁用 misched_core，DirectEngine 按三簇固定目标细分写频（智能 1.6416/1.6512/2.0448 GHz 等），一次性写入；墓碑冻结内置在 App 中，需 LSPosed 启用本 App（system + com.miui.powerkeeper），仅支持小米 HyperOS 1.0~4.0。"
 }
