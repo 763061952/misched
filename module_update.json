@@ -2,5 +2,5 @@
  "version": "4.5.32",
  "versionCode": 40532,
  "module": "https://github.com/763061952/misched/releases/download/module-v4.5.32/misched_core_v4.5.32.zip",
- "notes": "v4.5.32 空壳模块：不常驻、不写频、无守护；纯 App 负责三簇细分写频；墓碑为 App 内置 LSPosed 能力，不依赖本模块。"
+ "notes": "空壳模块，不含常驻功能。"
 }
