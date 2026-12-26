@@ -1,7 +1,7 @@
 {
- "version": "4.6.510",
- "versionCode": 41010,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.510/AutoPower_v4.6.510.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.510/AutoPower_v4.6.510.apk",
- "notes": "LSPosed 状态卡液态玻璃；墓碑冻结标题并入模块激活卡。修复默认主题：芯片区域电路流动、CPU 动效、按钮裁切/挤压/阴影。控制中心快充快捷图标重绘；GPU 满帧由 @Innovator 赞助更新。超级岛展开卡片显示预估亮屏、无横线、带符号/图片；白名单加入地图/音乐/异环；自动省电默认开。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
+ "version": "4.6.511",
+ "versionCode": 41011,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.511/AutoPower_v4.6.511.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.511/AutoPower_v4.6.511.apk",
+ "notes": "默认主题主页上下滑动卡顿修复：CPU 板与玄戒 O3 芯片从软件层改为 GPU 硬件层，滚动不再走 CPU 软件绘制。LSPosed 状态卡液态玻璃；墓碑冻结标题并入模块激活卡。修复默认主题：芯片区域电路流动、CPU 动效、按钮裁切/挤压/阴影。控制中心快充快捷图标重绘；GPU 满帧由 @Innovator 赞助更新。超级岛展开卡片显示预估亮屏、无横线、带符号/图片；白名单加入地图/音乐/异环；自动省电默认开。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
 }
