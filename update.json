@@ -1,7 +1,7 @@
 {
- "version": "4.6.478",
- "versionCode": 40978,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.478/AutoPower_v4.6.478.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.478/AutoPower_v4.6.478.apk",
- "notes": "快捷方式亮屏快充图标重绘；GPU 满帧由用户赞助更新。删除暴力快充；温度伪装支持常开；亮屏快充和一键还原加入液体检测保护。默认主题芯片区加入流动电路和 CPU 动效，线路只接到芯片边缘焊盘，不穿过 CPU。修复顶部按钮文字裁切、界面风格按钮挤压和按钮阴影；自动省电默认开启。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
+ "version": "4.6.481",
+ "versionCode": 40981,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.481/AutoPower_v4.6.481.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.481/AutoPower_v4.6.481.apk",
+ "notes": "快捷方式亮屏快充图标重绘；GPU 满帧由用户赞助更新，已修复满频锁定并显示 GPU 最高频。删除暴力快充；温度伪装支持常开；亮屏快充和一键还原加入液体检测保护。超级岛白名单加入地图和音乐软件；默认主题芯片区加入流动电路 CPU 动效，线路只接芯片焊盘不穿过 CPU。修复顶部按钮文字裁切、界面风格按钮挤压和按钮阴影；自动省电默认开启。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
 }
