@@ -1,7 +1,7 @@
 {
- "version": "4.6.483",
- "versionCode": 40983,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.483/AutoPower_v4.6.483.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.483/AutoPower_v4.6.483.apk",
- "notes": "GPU 满帧改为直接写 sysfs 并持续守护，不再被压制/热控回写降频。游戏加入内置白名单，实测《异环》CPU 十核满频、GPU 满频锁定。快捷方式亮屏快充图标重绘；删除暴力快充；温度伪装支持常开；亮屏快充和一键还原加入液体检测保护。超级岛白名单加入地图和音乐软件；默认主题芯片区加入流动电路 CPU 动效，线路只接芯片焊盘不穿过 CPU。修复顶部按钮文字裁切、界面风格按钮挤压和按钮阴影；自动省电默认开启。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
+ "version": "4.6.487",
+ "versionCode": 40987,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.487/AutoPower_v4.6.487.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.487/AutoPower_v4.6.487.apk",
+ "notes": "GPU 满帧改为 200ms 守护，压制/一键还原期间保持 1593/854MHz 不回落。超级岛右侧固定带图：优先前台应用图标，无前台时显示本应用图标；CPU 标签改为 4× 3.15G 并增加行距。快捷方式亮屏快充图标重绘；删除暴力快充；温度伪装支持常开；亮屏快充和一键还原加入液体检测保护。超级岛白名单加入地图和音乐软件；游戏《异环》加入内置白名单；默认主题芯片区加入流动电路 CPU 动效。修复顶部按钮文字裁切、界面风格按钮挤压和按钮阴影；自动省电默认开启。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
 }
