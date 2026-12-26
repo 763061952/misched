@@ -3,5 +3,5 @@
  "versionCode": 40968,
  "apk": "https://github.com/763061952/misched/releases/download/v4.6.468/AutoPower_v4.6.468.apk",
  "url": "https://github.com/763061952/misched/releases/download/v4.6.468/AutoPower_v4.6.468.apk",
- "notes": "亮屏快充、温度伪装的应用内文案改为“现在可以常开，不耗电了”。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能或主题，可以和作者赞助添加。QQ 群：1084149959"
+ "notes": "快捷方式亮屏快充图标重绘；GPU 满帧由 @Innovator 赞助更新。删除暴力快充；温度伪装支持常开；亮屏快充和一键还原加入液体检测保护。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
 }
