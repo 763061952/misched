@@ -3,5 +3,5 @@
  "versionCode": 40966,
  "apk": "https://github.com/763061952/misched/releases/download/v4.6.466/AutoPower_v4.6.466.apk",
  "url": "https://github.com/763061952/misched/releases/download/v4.6.466/AutoPower_v4.6.466.apk",
- "notes": "快捷方式亮屏快充图标更新；GPU 满帧由 @Innovator 赞助更新。修复充电时一键还原触发液体检测。超级岛需要勾选 LSPosed 后软重启生效。QQ 群：1084149959"
+ "notes": "快捷方式“亮屏快充”图标重绘。GPU 满帧由 @Innovator 赞助，控制页小字已标注。删除暴力快充。温度伪装文案改为“支持常开 · 一次性写入”。亮屏快充写入增加保护：插电稳定 15 秒后写入，每 60 秒最多一次，分步写入，检测到液体告警则跳过。充电时一键还原不再触碰充电相关的热区，并先停掉亮屏快充写入；关闭亮屏快充时也改为分步写入，避开液体检测。超级岛需要勾选 LSPosed 后软重启生效。QQ 群：1084149959"
 }
