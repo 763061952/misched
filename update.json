@@ -3,5 +3,5 @@
  "versionCode": 41003,
  "apk": "https://github.com/763061952/misched/releases/download/v4.6.503/AutoPower_v4.6.503.apk",
  "url": "https://github.com/763061952/misched/releases/download/v4.6.503/AutoPower_v4.6.503.apk",
- "notes": "墓碑冻结卡内恢复完整“✓ 模块已激活”状态卡：模块状态、设备、版本/Root 两栏、四个作用域胶囊、修改后软重启提示；配色跟随各主题。修复亮屏快充插电触发检测到液体：不再写 wired_thermal_remove / wired_ctrl_limit。修复默认主题：芯片区域电路流动、CPU 动效、按钮裁切/挤压/阴影。控制中心亮屏快充快捷图标重绘；GPU 满帧由 @Innovator 赞助更新。超级岛展开卡片显示预估亮屏、无横线、带符号/图片；白名单加入地图/音乐/异环；自动省电默认开。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
+ "notes": "修复默认主题：芯片区域电路流动、CPU 动效、按钮裁切/挤压/阴影。控制中心亮屏快充快捷图标重绘；GPU 满帧由 @Innovator 赞助更新。超级岛展开卡片显示预估亮屏、无横线、带符号/图片；白名单加入地图/音乐/异环；自动省电默认开。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
 }
