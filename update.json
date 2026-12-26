@@ -1,7 +1,7 @@
 {
- "version": "4.6.505",
- "versionCode": 41005,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.505/AutoPower_v4.6.505.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.505/AutoPower_v4.6.505.apk",
- "notes": "墓碑冻结状态卡改为液态玻璃背景。去掉墓碑冻结卡片的大段说明文字，把「墓碑冻结」标题并入「模块已激活」附近。修复默认主题：芯片区域电路流动、CPU 动效、按钮裁切/挤压/阴影。控制中心亮屏快充快捷图标重绘；GPU 满帧由 @Innovator 赞助更新。超级岛展开卡片显示预估亮屏、无横线、带符号/图片；白名单加入地图/音乐/异环；自动省电默认开。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
+ "version": "4.6.508",
+ "versionCode": 41008,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.508/AutoPower_v4.6.508.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.508/AutoPower_v4.6.508.apk",
+ "notes": "修复亮屏快充越充越慢：持续把 wired_ctrl_limit 压回 3，实测充电 30W；不写 wired_thermal_remove 触发液体误报。更新/重启后自动重建亮屏快充守护脚本。LSPosed 状态卡改为液态玻璃，墓碑冻结标题并入模块激活卡。修复默认主题：芯片区域电路流动、CPU 动效、按钮裁切/挤压/阴影。控制中心亮屏快充快捷图标重绘；GPU 满帧由 @Innovator 赞助更新。超级岛展开卡片显示预估亮屏、无横线、带符号/图片；白名单加入地图/音乐/异环；自动省电默认开。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
 }
