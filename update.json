@@ -1,7 +1,7 @@
 {
- "version": "4.6.462",
- "versionCode": 40962,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.462/AutoPower_v4.6.462.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.462/AutoPower_v4.6.462.apk",
- "notes": "修复拔电后充电岛残留。超级岛需要勾选 LSPosed 后软重启生效。QQ 群：1084149959"
+ "version": "4.6.463",
+ "versionCode": 40963,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.463/AutoPower_v4.6.463.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.463/AutoPower_v4.6.463.apk",
+ "notes": "控制页更新：GPU 满帧、亮屏快充写入保护、快捷图标重绘。超级岛需要勾选 LSPosed 后软重启生效。QQ 群：1084149959"
 }
