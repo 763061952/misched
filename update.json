@@ -1,7 +1,7 @@
 {
- "version": "4.6.501",
- "versionCode": 41001,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.501/AutoPower_v4.6.501.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.501/AutoPower_v4.6.501.apk",
- "notes": "LSPosed 状态卡片适配各主题配色：使用当前主题 palette 的 cardTop/cardBot、teal/red、text/sub/muted，日系、雪天、天气、圣诞、默认和夜间主题都跟随。修复亮屏快充插电触发检测到液体：不再写 wired_thermal_remove / wired_ctrl_limit。修复默认主题：芯片区域电路流动、CPU 动效、按钮裁切/挤压/阴影。控制中心亮屏快充快捷图标重绘；GPU 满帧由 @Innovator 赞助更新。超级岛展开卡片显示预估亮屏、无横线、带符号/图片；白名单加入地图/音乐/异环；自动省电默认开。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
+ "version": "4.6.502",
+ "versionCode": 41002,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.502/AutoPower_v4.6.502.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.502/AutoPower_v4.6.502.apk",
+ "notes": "LSPosed 检测状态直接写进墓碑冻结卡片：显示已激活/未激活、四个作用域勾选、修改后软重启提示，不再单独放激活卡片。LSPosed 卡片配色继续跟随当前主题 palette。修复亮屏快充插电触发检测到液体：不再写 wired_thermal_remove / wired_ctrl_limit。修复默认主题：芯片区域电路流动、CPU 动效、按钮裁切/挤压/阴影。控制中心亮屏快充快捷图标重绘；GPU 满帧由 @Innovator 赞助更新。超级岛展开卡片显示预估亮屏、无横线、带符号/图片；白名单加入地图/音乐/异环；自动省电默认开。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
 }
