@@ -1,7 +1,7 @@
 {
- "version": "4.6.560",
- "versionCode": 41027,
- "apk": "https://github.com/763061952/misched/releases/download/v4.6.560/AutoPower_v4.6.560.apk",
- "url": "https://github.com/763061952/misched/releases/download/v4.6.560/AutoPower_v4.6.560.apk",
+ "version": "4.6.564",
+ "versionCode": 41064,
+ "apk": "https://github.com/763061952/misched/releases/download/v4.6.564/AutoPower_v4.6.564.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v4.6.564/AutoPower_v4.6.564.apk",
  "notes": "壁纸主题支持 live 图。新增各种液态玻璃样式。顶部状态栏渐变模糊。GPU 满帧由用户赞助更新。超级岛需要勾选 LSPosed 后软重启生效。需要什么新功能可以和作者赞助添加。QQ 群：1084149959"
 }
