@@ -1,7 +1,7 @@
 {
- "version": "5.0.412",
- "versionCode": 50412,
- "apk": "https://github.com/763061952/misched/releases/download/v5.0.412/AutoPower_v5.0.412.apk",
- "url": "https://github.com/763061952/misched/releases/download/v5.0.412/AutoPower_v5.0.412.apk",
+ "version": "5.0.414",
+ "versionCode": 50414,
+ "apk": "https://github.com/763061952/misched/releases/download/v5.0.414/AutoPower_v5.0.414.apk",
+ "url": "https://github.com/763061952/misched/releases/download/v5.0.414/AutoPower_v5.0.414.apk",
  "notes": "修复壁纸商店引擎问题\n修复steam壁纸商店登陆以及作者账号试用。直接就能体验\n增加自定义调频 加极简主题\n下载失败加 QQ 群 1084149959\n超级岛与冻结无需LSPosed\n更新后软重启取消以前注入\n新增：功耗检测支持一键杀耗电进程，清理后台高占用应用和异常 root 辅助进程\n新增：一键禁用/解除非必要系统杂项；进程行支持结束/解除\n新增：常驻岛前台保活，退出游戏后继续更新；息屏自动降频\n修复：温度伪装插电自动关闭、开关状态不同步\n调整：写频在 43℃ 以上仍接管，不再主动交还官方"
 }
